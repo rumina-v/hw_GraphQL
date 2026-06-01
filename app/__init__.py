@@ -1,0 +1,1 @@
+"""FastAPI GraphQL homework application."""
